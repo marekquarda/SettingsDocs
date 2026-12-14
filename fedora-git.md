@@ -7,7 +7,7 @@ Open repo to change
 ```
 //$ git remote set-url origin ssh://admin@NasStation:/volume1/git-server/new-git-repo
 //$ git remote set-url origin ssh://git@fedora:/home/git/repositories/directx11.git
-//git remote set-url origin ssh://git@fedora:/repositories/izgopegl2026.git
+//git remote set-url origin ssh://git@fedora:/home/git/repositories/repositories/izgopegl2026.git
 git remote add origin ssh://git@fedora:/repositories/izgopegl2026.git
 git fetch
 git push
@@ -18,7 +18,7 @@ $ git config --global user.name "Marek Xara Quarda"
 
 Test clone 
 ```
-git clone ssh://git@fedora:/repositories/izgopegl2026.git
+git clone ssh://git@fedora:/home/git/repositories/repositories/izgopegl2026.git
 ```
 Info remote repo
 ```
